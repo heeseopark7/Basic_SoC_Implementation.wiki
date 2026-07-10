@@ -1,3 +1,0 @@
-### Half Adder
-
-### Full Adder
