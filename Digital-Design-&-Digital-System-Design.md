@@ -1,1 +1,1 @@
-* 7/13 : captor 4. Comb_logic (adder) 
+* 7/13 : [Digital Design captor 4. Comb_logic] 
