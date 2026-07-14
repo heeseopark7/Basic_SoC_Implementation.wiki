@@ -1,3 +1,3 @@
-1. Half Adder
+[1. Half Adder]
 
 2. Full Adder
