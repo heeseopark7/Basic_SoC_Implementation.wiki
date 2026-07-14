@@ -2,4 +2,4 @@
 
 [[2. Full Adder]]
 
-[[3. Binary Adder]]
+[[3. Four-bit Adder]]
