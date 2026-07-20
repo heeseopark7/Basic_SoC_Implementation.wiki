@@ -1,9 +1,9 @@
-[[1. Half Adder]]
+[[1. Half Adder]] 7/13
 
-[[2. Full Adder]]
+[[2. Full Adder]] 7/13
 
-[[3. Four-bit Adder]]
+[[3. Four-bit Adder]] 7/14
 
-[[4. Full adder with P and G shown]]
+[[4. Full adder with P and G shown]] 7/14
 
-[[dd]]
+[[5. Four-bit adder with carry lookahead]] 7/20
