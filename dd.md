@@ -1,3 +1,0 @@
-``verilog
-input ss;
-``
