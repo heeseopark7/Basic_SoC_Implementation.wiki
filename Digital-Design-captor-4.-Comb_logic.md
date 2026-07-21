@@ -7,3 +7,5 @@
 [[4. Full adder with P and G shown]] 7/14
 
 [[5. Four-bit adder with carry lookahead]] 7/20
+
+[[6. Subtractor]] 7/21
