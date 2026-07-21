@@ -8,4 +8,4 @@
 
 [[5. Four-bit adder with carry lookahead]] 7/20
 
-[[6. Subtractor]] 7/21
+[[6. Four-bit adder-subtractor]] 7/21
