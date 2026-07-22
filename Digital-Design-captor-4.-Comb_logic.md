@@ -14,7 +14,6 @@
 
 [[8. Two-bit by two-bit binary multiplier]] 7/22
 
-[[9. Four-bit by four-bit binary multiplier]]
-
+[[9. Four-bit by four-bit binary multiplier]] 7/22-7/23
 
 [[10. Four-bit magnitude comparator]]
