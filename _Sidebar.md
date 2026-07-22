@@ -14,4 +14,3 @@
 
 ### 📚 강의 노트
 - [[Digital Design & Digital System Design]]
-- [[Digital Design captor 4. Comb_logic]]
