@@ -2,7 +2,7 @@
 [[Home]]
 
 ### 📘 Ch4. Combinational Logic
-[[1. Half Adder|Half-Adder]]
+[[1. Half Adder|[Half-Adder](https://github.com/heeseopark7/Basic_SoC_Implementation.wiki.git)]]
 [[2. Full Adder|Full-Adder]]
 [[3. Four bit Adder|Four-bit-Adder]]
 [[4. Full adder with P and G shown|Full-adder-with-P-and-G-shown]]
