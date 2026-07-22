@@ -10,7 +10,7 @@
 
 [[6. Four-bit adder-subtractor]] 7/21
 
-[[7. Block diagram of a BCD adder]]
+[[7. Block diagram of a BCD adder]] 7/22
 
 
 [[8. Two-bit by two-bit binary multiplier]]
