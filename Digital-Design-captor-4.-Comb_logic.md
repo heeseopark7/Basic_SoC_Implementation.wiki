@@ -12,9 +12,7 @@
 
 [[7. Block diagram of a BCD adder]] 7/22
 
-
-[[8. Two-bit by two-bit binary multiplier]]
-
+[[8. Two-bit by two-bit binary multiplier]] 7/22
 
 [[9. Four-bit by four-bit binary multiplier]]
 
