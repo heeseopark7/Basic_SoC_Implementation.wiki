@@ -12,6 +12,7 @@
 - [[9. Four-bit by four-bit binary multiplier]]
 - [[10. Four-bit magnitude comparator]]
 - [[11. Three-to-eight-line decoder]]
+- [[12. Two-to-four-line decoder with enable input]]
 
 ### 📚 강의 노트
 - [[Digital Design & Digital System Design]]
