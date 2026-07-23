@@ -20,6 +20,6 @@
 
 [[11. Three-to-eight-line decoder]] 7/23
 
-[[12. Two-to-four-line decoder with enable input]]
+[[12. Two-to-four-line decoder with enable input]] 7/23
 
-[[13. 4 x 16 decoder constructed with two 3 x 8 decoders]]
+[[13. 4 x 16 decoder constructed with two 3 x 8 decoders]] 7/23
