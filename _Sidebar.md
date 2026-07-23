@@ -11,6 +11,7 @@
 - [[8. Two-bit by two-bit binary multiplier]]
 - [[9. Four-bit by four-bit binary multiplier]]
 - [[10. Four-bit magnitude comparator]]
+- [[11. Three-to-eight-line decoder]]
 
 ### 📚 강의 노트
 - [[Digital Design & Digital System Design]]
