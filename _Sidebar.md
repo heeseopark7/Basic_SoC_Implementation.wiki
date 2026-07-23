@@ -14,6 +14,6 @@
 - [[11. Three-to-eight-line decoder]]
 - [[12. Two-to-four-line decoder with enable input]]
 - [[13. 4 x 16 decoder constructed with two 3 x 8 decoders]]
-
+- [[14. Implementation of a full adder with a decoder]]
 ### 📚 강의 노트
 - [[Digital Design & Digital System Design]]
