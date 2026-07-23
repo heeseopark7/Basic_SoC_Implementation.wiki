@@ -25,3 +25,11 @@
 [[13. 4 x 16 decoder constructed with two 3 x 8 decoders]] 7/23
 
 [[14. Implementation of a full adder with a decoder]] 7/23
+
+[[15. Four-input priority encoder]]
+
+[[16. Two-to-one-line multiplexer]]
+
+[[17. Four-to-one-line multiplexer]]
+
+[[18. Quadruple two-to-one-line multiplexer]]
