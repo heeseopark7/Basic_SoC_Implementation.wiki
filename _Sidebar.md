@@ -19,7 +19,7 @@
 - [[16. Two-to-one-line multiplexer]]
 - [[17. Four-to-one-line multiplexer]]
 - [[18. Quadruple two-to-one-line multiplexer]]
-- [[19. Implementing a Boolean function with a multiplexer]]
+- [19. Implementing a Boolean function with a multiplexer](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/19.-Implementing-a-Boolean-function-with-a-multiplexer)
 - [20. Implementing a four-input function with a multiplexer](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/20.-Implementing-a-four-input-function-with-a-multiplexer)
 - [21. Three-State-Gates : 2-to-1 line mux](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/21.-Three-State-Gates-%3A-2-to-1-line-mux)
 - [22. Three-State-Gates : 4-to-1 line mux](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/22.-Three-State-Gates-%3A-4-to-1-line-mux)
