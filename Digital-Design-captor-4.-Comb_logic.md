@@ -33,3 +33,11 @@
 [[17. Four-to-one-line multiplexer]] 7/24
 
 [[18. Quadruple two-to-one-line multiplexer]] 7/24
+
+[[19. Implementing a Boolean function with a multiplexer]]
+
+[[20. Implementing a four-input function with a multiplexer]]
+
+[[21. Three-State-Gates : 2-to-1 line mux]]
+
+[[22. Three-State-Gates : 4-to-1 line mux]]
