@@ -26,7 +26,7 @@
 
 [[14. Implementation of a full adder with a decoder]] 7/23
 
-[[15. Four-input priority encoder]]
+[[15. Four-input priority encoder]] 7/24
 
 [[16. Two-to-one-line multiplexer]]
 
