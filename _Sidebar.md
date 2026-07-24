@@ -24,5 +24,6 @@
 - [21. Three-State-Gates : 2-to-1 line mux](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/21.-Three-State-Gates-%3A-2-to-1-line-mux)
 - [22. Three-State-Gates : 4-to-1 line mux](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/22.-Three-State-Gates-%3A-4-to-1-line-mux)
 ### 📘 Ch5. Synchronous Sequential Logic
+- [1. SR Latch](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/1.-SR-Latch)
 ### 📚 강의 노트
 - [[Digital Design & Digital System Design]]
