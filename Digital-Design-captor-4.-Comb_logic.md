@@ -28,8 +28,8 @@
 
 [[15. Four-input priority encoder]] 7/24
 
-[[16. Two-to-one-line multiplexer]]
+[[16. Two-to-one-line multiplexer]] 7/24
 
-[[17. Four-to-one-line multiplexer]]
+[[17. Four-to-one-line multiplexer]] 7/24
 
-[[18. Quadruple two-to-one-line multiplexer]]
+[[18. Quadruple two-to-one-line multiplexer]] 7/24
