@@ -34,7 +34,7 @@
 
 [[18. Quadruple two-to-one-line multiplexer]] 7/24
 
-[[19. Implementing a Boolean function with a multiplexer]]
+[[19. Implementing a Boolean function with a multiplexer]] 7/25
 
 [[20. Implementing a four-input function with a multiplexer]]
 
