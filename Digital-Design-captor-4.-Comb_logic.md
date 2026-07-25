@@ -36,6 +36,7 @@
 
 [[19. Implementing a Boolean function with a multiplexer]] 7/25
 
+[[20-1. 8 x 1 MUX ]]
 [[20. Implementing a four-input function with a multiplexer]]
 
 [[21. Three-State-Gates : 2-to-1 line mux]]
