@@ -1,4 +1,4 @@
-[[0. Sequential Logic]]
+[[0. Sequential Logic]] 7/25
 
 [[1. SR latch with NOR gates]]
 
