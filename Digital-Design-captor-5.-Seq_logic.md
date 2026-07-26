@@ -2,8 +2,8 @@
 
 [[1. SR latch with NOR gates]] 7/25
 
-[[2. SR latch with NAND gates]]
+[[2. SR latch with NAND gates]] 7/26
 
-[[3. SR latch with control input]]
+[[3. SR latch with control input]] 7/26
 
 [[4. D latch]]
