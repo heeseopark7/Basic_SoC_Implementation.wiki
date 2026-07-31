@@ -9,3 +9,5 @@
 [[4. D latch]] 7/31
 
 [[5. Master-slave D flip-flop]] 7/31
+  
+[[6. Positive-edge-triggeered D flip-flop]] 7/31
