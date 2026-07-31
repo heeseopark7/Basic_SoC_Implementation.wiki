@@ -6,4 +6,6 @@
 
 [[3. SR latch with control input]] 7/26
 
-[[4. D latch]]
+[[4. D latch]] 7/31
+
+[[5. Master-slave D flip-flop]] 7/31
