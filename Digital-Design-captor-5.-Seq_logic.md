@@ -11,3 +11,12 @@
 [[5. Master-slave D flip-flop]] 7/31
   
 [[6. Positive-edge-triggeered D flip-flop]] 7/31
+
+[[7. JK flip-flop]]
+
+[[8. T flip-flop]]
+
+[[9. D flip-flop with asynchronous reset]]
+
+[[10. example of sequential circuit]]
+
