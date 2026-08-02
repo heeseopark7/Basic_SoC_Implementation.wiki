@@ -12,7 +12,7 @@
   
 [[6. Positive-edge-triggeered D flip-flop]] 7/31
 
-[[7. JK flip-flop]]
+[[7. JK flip-flop]] 8/1
 
 [[8. T flip-flop]]
 
