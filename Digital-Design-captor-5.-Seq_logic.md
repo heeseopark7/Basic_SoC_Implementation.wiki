@@ -14,9 +14,9 @@
 
 [[7. JK flip-flop]] 8/1
 
-[[8. T flip-flop]]
+[[8. T flip-flop]] 8/1
 
-[[9. D flip-flop with asynchronous reset]]
+[[9. D flip-flop with asynchronous reset]] 8/1
 
 [[10. example of sequential circuit]]
 
