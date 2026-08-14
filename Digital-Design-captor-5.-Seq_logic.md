@@ -22,3 +22,4 @@
 
 [[11. Sequential circuit with D flip-flop]] 8/14
 
+[[12. Sequential circuit with JK flip-flop]] 8/14
