@@ -18,5 +18,7 @@
 
 [[9. D flip-flop with asynchronous reset]] 8/1
 
-[[10. example of sequential circuit]]
+[[10. example of sequential circuit]] 8/14
+
+[[11. Sequential circuit with D flip-flop]] 8/14
 
