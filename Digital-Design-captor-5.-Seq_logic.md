@@ -25,3 +25,5 @@
 [[12. Sequential circuit with JK flip-flop]] 8/14
 
 [[13. Sequential circuit with T flip-flop]] 8/16
+
+[[14. FSM]] 8/16
