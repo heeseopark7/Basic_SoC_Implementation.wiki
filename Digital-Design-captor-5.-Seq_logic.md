@@ -27,3 +27,5 @@
 [[13. Sequential circuit with T flip-flop]] 8/16
 
 [[14. FSM]] 8/16
+
+[[15. Design Procedure]] 8/17
