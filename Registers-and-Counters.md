@@ -1,4 +1,4 @@
-[[0. Registers and counters]] 8/19  
+[[0. Registers]] 8/19  
 [[1. Four-bit register]]   
 [[2. Four-bit register with parallel load]]  
 [[3. Four-bit shift register]]  
