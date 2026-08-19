@@ -1,5 +1,4 @@
-[[0. Registers]] 8/19  
-[[1. Four-bit register]]   
+[[1. Four-bit register]] 8/19  
 [[2. Four-bit register with parallel load]]  
 [[3. Four-bit shift register]]  
 [[4. Serial transfer from register A to register B]]  
