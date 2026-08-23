@@ -4,7 +4,7 @@
   
 [[3. Four-bit shift register]] 8/19  
   
-[[4. Serial transfer from register A to register B]]  
+[[4. Serial transfer from register A to register B]] 8/23
     
 [[5. Serial adder]]  
     
