@@ -8,7 +8,7 @@
     
 [[5. Serial adder]] 8/24  
     
-[[6. Second form of serial adder]]  
+[[6. Second form of serial adder]] 8/24
     
 [[7. Four-bit universal shift register]]  
     
