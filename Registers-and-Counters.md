@@ -6,7 +6,7 @@
   
 [[4. Serial transfer from register A to register B]] 8/23
     
-[[5. Serial adder]]  
+[[5. Serial adder]] 8/24  
     
 [[6. Second form of serial adder]]  
     
