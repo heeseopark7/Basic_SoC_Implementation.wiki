@@ -14,7 +14,7 @@
     
 [[8. Four-bit binary ripple counter]] 8/25  
     
-[[9. BCD ripple counter]]  
+[[9. BCD ripple counter]]  8/25
     
 [[10. Four-bit synchronous binary counter]]  
   
