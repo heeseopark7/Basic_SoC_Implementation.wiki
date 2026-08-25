@@ -10,9 +10,9 @@
     
 [[6. Second form of serial adder]] 8/24
     
-[[7. Four-bit universal shift register]]  
+[[7. Four-bit universal shift register]] 8/25  
     
-[[8. Four-bit binary ripple counter]]  
+[[8. Four-bit binary ripple counter]] 8/25  
     
 [[9. BCD ripple counter]]  
     
