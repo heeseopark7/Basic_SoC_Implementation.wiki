@@ -15,18 +15,20 @@
 [[8. Four-bit binary ripple counter]] 8/25  
     
 [[9. BCD ripple counter]]  8/25
+
+[[10. Block diagram of a three-decade decimal BCD counter]]  8/26
     
-[[10. Four-bit synchronous binary counter]]  
+[[11. Four-bit synchronous binary counter]]  
   
-[[11. Four-bit up-down binary counter]]  
+[[12. Four-bit up-down binary counter]]  
   
-[[12. Four-bit binary counter with parallel load]]  
+[[13. Four-bit binary counter with parallel load]]  
   
-[[13. Two ways to achieve a BCD counter using a counter with parallel load]]  
+[[14. Two ways to achieve a BCD counter using a counter with parallel load]]  
   
-[[14. Counter with unused states]]  
+[[15. Counter with unused states]]  
   
-[[15. Generation of timing signals]]  
+[[16. Generation of timing signals]]  
   
-[[16. Construction of a Johnson counter]]  
+[[17. Construction of a Johnson counter]]  
   
