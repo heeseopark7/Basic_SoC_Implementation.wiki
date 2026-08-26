@@ -18,9 +18,9 @@
 
 [[10. Block diagram of a three-decade decimal BCD counter]]  8/26
     
-[[11. Four-bit synchronous binary counter]]  
+[[11. Four-bit synchronous binary counter]]  8/26
   
-[[12. Four-bit up-down binary counter]]  
+[[12. Four-bit up-down binary counter]]  8/26  
   
 [[13. Four-bit binary counter with parallel load]]  
   
