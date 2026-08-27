@@ -30,5 +30,5 @@
   
 [[16. Ring Counter]] 8/27
   
-[[17. Construction of a Johnson counter]] 8/27  
+[[17. Johnson counter]] 8/27  
   
