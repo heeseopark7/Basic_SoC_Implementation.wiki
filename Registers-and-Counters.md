@@ -28,7 +28,7 @@
   
 [[15. Counter with unused states]] 8/27
   
-[[16. Generation of timing signals]] 8/27
+[[16. Ring Counter]] 8/27
   
 [[17. Construction of a Johnson counter]] 8/27  
   
