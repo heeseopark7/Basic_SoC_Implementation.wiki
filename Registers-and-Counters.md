@@ -26,9 +26,9 @@
   
 [[14. Two ways to achieve a BCD counter using a counter with parallel load]] 8/27
   
-[[15. Counter with unused states]]  
+[[15. Counter with unused states]] 8/27
   
-[[16. Generation of timing signals]]  
+[[16. Generation of timing signals]] 8/27
   
-[[17. Construction of a Johnson counter]]  
+[[17. Construction of a Johnson counter]] 8/27  
   
