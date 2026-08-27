@@ -22,7 +22,7 @@
   
 [[12. Four-bit up-down binary counter]]  8/26  
   
-[[13. Four-bit binary counter with parallel load]]  
+[[13. Four-bit binary counter with parallel load]] 8/27
   
 [[14. Two ways to achieve a BCD counter using a counter with parallel load]]  
   
