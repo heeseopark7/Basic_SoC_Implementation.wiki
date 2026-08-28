@@ -1,4 +1,4 @@
-- [[Chapter 1. Review of logic Design Fundamentals]]
+- 8/29 ~  : [[Chapter 1. Review of logic Design Fundamentals]]
 
 - [[Chapter 2. Introduction to VHDL]]
 
