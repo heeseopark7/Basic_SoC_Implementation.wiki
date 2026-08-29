@@ -6,7 +6,7 @@
   
 ### 📘 [Ch6. Registers and Counters](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/Digital-Design-chapter-6.-Register-and-Counters)
   
-## Digital System Design
+## [Digital System Design](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/Digital-System-Design)
   
 ## Computer Architecture
   
