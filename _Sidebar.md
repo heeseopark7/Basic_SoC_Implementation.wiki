@@ -1,4 +1,4 @@
-## Digital Design
+## [Digital Design](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/Digital-Design)
 
 ### 📘 [Ch4. Combinational Logic](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/Digital-Design-chapter-4.-Comb_logic)
 
