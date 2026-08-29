@@ -4,5 +4,7 @@
   
 [[ 1.6 Flip-Flops and Latches ]] 8/29
   
-
+[[ 1.7 Mealy Sequential Circuit Design ]] 8/29  
+  
+[[ 1.8 Moore Sequential Circuit Design ]]
   
