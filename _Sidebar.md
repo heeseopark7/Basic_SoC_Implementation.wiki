@@ -8,5 +8,5 @@
   
 ## [Digital System Design](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/Digital-System-Design)
   
-## Computer Architecture
+## [Computer Architecture](https://github.com/heeseopark7/Basic_SoC_Implementation/wiki/Computer-Architecture)
   
