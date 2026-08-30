@@ -12,3 +12,9 @@
   
 [[ 1.8 Moore Sequential Circuit Design ]]
   
+[[ 1.9 Equivalent States and Reduction of State Tables ]]
+  
+[[ 1.10 Sequential Circuit Timing ]]
+  
+[[ 1.11 Tristate Logic and Busses Problems ]]
+  
