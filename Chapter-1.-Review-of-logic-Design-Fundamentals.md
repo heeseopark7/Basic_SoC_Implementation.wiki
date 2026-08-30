@@ -6,7 +6,7 @@
   
 [[ 1.7 Mealy Sequential Circuit Design ]] 8/29  
   
-[[ 1.7.1 Sequence Detector ]] 8/29
+[[ 1.7.1 Sequence Detector ]] 8/30
   
 [[ 1.7.2 BCD to Excess-3Code Converter ]]  
   
