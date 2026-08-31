@@ -14,7 +14,7 @@
   
 [[ 1.8.1 Sequence Detector ]] 8/31
   
-[[ 1.8.2 NRZ to Manchester Code Converter ]]
+[[ 1.8.2 NRZ to Manchester Code Converter ]] 8/31
   
 [[ 1.9 Equivalent States and Reduction of State Tables ]]
   
