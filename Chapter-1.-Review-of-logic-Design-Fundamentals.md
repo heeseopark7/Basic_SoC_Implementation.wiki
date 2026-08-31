@@ -10,9 +10,9 @@
   
 [[ 1.7.2 BCD to Excess-3Code Converter ]] 8/30
   
-[[ 1.8 Moore Sequential Circuit Design ]]
+[[ 1.8 Moore Sequential Circuit Design ]] 8/31
   
-[[ 1.8.1 Sequence Detector ]]
+[[ 1.8.1 Sequence Detector ]] 8/31
   
 [[ 1.8.2 NRZ to Manchester Code Converter ]]
   
