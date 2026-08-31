@@ -12,6 +12,10 @@
   
 [[ 1.8 Moore Sequential Circuit Design ]]
   
+[[ 1.8.1 Sequence Detector ]]
+  
+[[ 1.8.2 NRZ to Manchester Code Converter ]]
+  
 [[ 1.9 Equivalent States and Reduction of State Tables ]]
   
 [[ 1.10 Sequential Circuit Timing ]]
