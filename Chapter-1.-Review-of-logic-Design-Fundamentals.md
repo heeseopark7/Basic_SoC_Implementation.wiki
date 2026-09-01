@@ -16,7 +16,7 @@
   
 [[ 1.8.2 NRZ to Manchester Code Converter ]] 8/31
   
-[[ 1.9 Equivalent States and Reduction of State Tables ]]
+[[ 1.9 Equivalent States and Reduction of State Tables ]] 8/31
   
 [[ 1.10 Sequential Circuit Timing ]]
   
