@@ -22,5 +22,5 @@
 
 [[ 1.10.3 Glitch - 1.10.4 Synchronous Design ]] 9/13
   
-[[ 1.11 Tristate Logic and Busses Problems ]]
+[[ 1.11 Tristate Logic and Busses Problems ]] 9/13
   
