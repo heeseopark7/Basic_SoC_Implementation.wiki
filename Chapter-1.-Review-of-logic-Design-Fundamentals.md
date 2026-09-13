@@ -18,7 +18,9 @@
   
 [[ 1.9 Equivalent States and Reduction of State Tables ]] 8/31
   
-[[ 1.10 Sequential Circuit Timing ]]
+[[ 1.10 Sequential Circuit Timing ]] 9/13
+
+[[ 1.10.3 Glitch - 1.10.4 Synchronous Design ]] 9/13
   
 [[ 1.11 Tristate Logic and Busses Problems ]]
   
