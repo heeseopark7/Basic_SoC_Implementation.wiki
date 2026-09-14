@@ -4,3 +4,6 @@
   
 [[ 2.8 Always Block with Event Control ]] 9/14  
   
+[[ 2.9 Verilog Delay Times ]] 9/14  
+  
+
