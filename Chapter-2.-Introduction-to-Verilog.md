@@ -1,1 +1,1 @@
-[[ 2.1 ~ 2.6 ]] 9/14
+[[ 2.1 ~ 2.6 Verilog Fundamentals — CAD Flow, Modules, and Sequential Assignment ]] 9/14
