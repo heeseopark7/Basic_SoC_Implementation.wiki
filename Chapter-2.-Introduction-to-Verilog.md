@@ -6,4 +6,7 @@
   
 [[ 2.9 Verilog Delay Times ]] 9/14  
   
+[[ 2.10 Compilation, Simulation and Synthesis of Verilog Code ]] 9/14  
+  
+
 
