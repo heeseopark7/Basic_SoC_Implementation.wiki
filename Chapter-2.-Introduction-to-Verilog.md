@@ -8,5 +8,6 @@
   
 [[ 2.10 Compilation, Simulation and Synthesis of Verilog Code ]] 9/14  
   
-
+[[ 2.11 Verilog Data Types and Operators ]] 9/14  
+  
 
